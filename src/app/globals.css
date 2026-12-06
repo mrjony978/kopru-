@@ -196,6 +196,20 @@ body {
   margin-top: 0.5rem;
 }
 
+/* ===== Muallif belgisi (footer) ===== */
+.site-footer {
+  margin-top: 1rem;
+  padding: 1.5rem 1rem 6rem;
+  border-top: 2px solid var(--line);
+  color: var(--muted);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
 /* ===== Sarlavha, sahifa, pastki menyu ===== */
 .page {
   flex: 1;

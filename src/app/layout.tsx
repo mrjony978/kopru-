@@ -55,6 +55,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </div>
         </header>
         <main className="page">{children}</main>
+        <footer className="site-footer">
+          <p>© 2026 Xudoyberganov Jahongir. Barcha huquqlar himoyalangan.</p>
+        </footer>
         <Yordamchi />
         <BottomNav />
         <ServiceWorkerRegister />
